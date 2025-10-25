@@ -362,3 +362,36 @@ nav {
     
     .video-card video { height: 180px; }
 }
+
+/* === SECRET BUTTON - ONLY YOU KNOW === */
+#secret-btn {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    width: 30px;
+    height: 30px;
+    background: transparent;
+    border: 2px dashed #ffd700;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 9999;
+    opacity: 0.3;
+    transition: all 0.3s ease;
+}
+
+#secret-btn:hover {
+    opacity: 1;
+    background: rgba(255, 215, 0, 0.1);
+    transform: scale(1.2);
+}
+
+#secret-btn::after {
+    content: '?';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 14px;
+    color: #ffd700;
+    font-weight: bold;
+}
